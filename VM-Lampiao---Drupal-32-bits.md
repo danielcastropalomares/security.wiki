@@ -1,4 +1,4 @@
-# Link descara vm 
+# Link descarga vm 
 
 https://www.vulnhub.com/entry/lampiao-1,249/
 
