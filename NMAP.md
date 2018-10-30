@@ -160,6 +160,7 @@ Ahora si ejecutamos los dos scripts, vemos que nos aparece la vulnerabilidad afe
 	| 
 
 Recordar que podemos consultar las diferentes BDD:
+
 	root@kali:/usr/share/nmap/scripts/vulscan# ls -liath /usr/share/nmap/scripts/vulscan/*.csv
 	922033 -rw-r--r-- 1 root root 4.4M Oct 30 20:50 /usr/share/nmap/scripts/vulscan/xforce.csv
 	922028 -rw-r--r-- 1 root root 1.8M Oct 30 20:50 /usr/share/nmap/scripts/vulscan/securitytracker.csv
