@@ -23,11 +23,7 @@ Vulnerabilidades web
 
 ` nikto -host x.x.x.x`
 
-# NMAP && metasploit
-
-` nmap -sV x.x.x.x -oX result.xml`
-
-`searchsploit -x --nmap result.xml`
+# [[ NMAP ]]
 
 # Pentesting
 
