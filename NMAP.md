@@ -5,8 +5,6 @@
 `searchsploit -x --nmap result.xml`
 
 # SCRIPTS
-
-Podemos listar todos los scripts en el siguiente directorio:
   
 Podemos listar todos los scripts en el siguiente directorio:
   
