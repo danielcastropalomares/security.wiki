@@ -117,13 +117,12 @@ Ahora vamos a crear un pequeño script:
 * Copiara el fichero  /root/.ssh/authorized_keys al /tmp
 * Copiara el fichero /tmp/authorized_keys al directorio /root
 
-
-	ted@Toppo:~$ cat copy_key 
-	import os
-	from shutil import copyfile
-	from sys import exit
-	original = '/root/.ssh/authorized_keys' 
-	bckoriginal = '/tmp/authorized_keys'
+   ted@Toppo:~$ cat copy_key 
+   import os
+   from shutil import copyfile
+   from sys import exit
+      original =  '/root/.ssh/authorized_keys' 
+  	bckoriginal = '/tmp/authorized_keys'
 	source = '/tmp/authorized_keys'
 	target = '/root/.ssh/authorized_keys'
 	#Create folder if not exist
