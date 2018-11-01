@@ -106,7 +106,7 @@ Una vez dentro, buscamos archivos/ejecutables que se encuentre en modo setuid:
 	/usr/bin/python2.7
 	141007 -rwsrwxrwx 1 root root 3.8M Aug 13  2016 /usr/bin/python2.7
 
-Encontramos que python se en encuentra en modo SUID. Como la maquina de destino tiene el servicio SSH levantado, vamos a aprovecharnos de ello y copiar nuestra key al authorized_keys. Tambien podemos modificar el /etc/shadow. Vamos a crear un script para copiar con python nuestra clave ssh al directorio root. Primero tendremos que crear el fichero authorized_keys:
+Encontramos que python se en encuentra en modo SUID. Como la maquina de destino tiene el servicio SSH levantado, vamos a aprovecharnos de ello y copiar nuestra key al authorized_keys al directorio '/root/.ssh'. Vamos a crear un script para copiar con python nuestra clave ssh al directorio root. Primero tendremos que crear el fichero authorized_keys:
 
 > cat /tmp/authorized_keys 
 > ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQCoj4xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx root@kali
