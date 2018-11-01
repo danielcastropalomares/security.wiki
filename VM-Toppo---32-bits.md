@@ -62,7 +62,7 @@ Con Nikto analizamos analizamos la estructura del servidor web, encontramos un d
 	---------------------------------------------------------------------------
 	+ 1 host(s) tested
 
-Accedemos via web al directorio y encontramos un fichero de texto dentro de el, "notes.txt". Que contienen un password:
+Accedemos vía web al directorio y encontramos un fichero de texto llamado "notes.txt", que contiene un password:
 
 `http://172.31.255.136/admin/notes.txt`
 
@@ -106,12 +106,12 @@ Una vez dentro, buscamos archivos/ejecutables que se encuentre en modo setuid:
 	/usr/bin/python2.7
 	141007 -rwsrwxrwx 1 root root 3.8M Aug 13  2016 /usr/bin/python2.7
 
-Encontramos que python se en encuentra en modo SUID. Como la maquina de destino tiene el servicio SSH levantado, vamos a aprovecharnos de ello y copiar nuestra key al authorized_keys. Tambien podemos modificar el /etc/shadow. Vamos a crear un script para copiar con python nuestra clave ssh al directorio root. Primero tendremos que crear el fichero autorized_keys:
+Encontramos que python se en encuentra en modo SUID. Como la maquina de destino tiene el servicio SSH levantado, vamos a aprovecharnos de ello y copiar nuestra key al authorized_keys. Tambien podemos modificar el /etc/shadow. Vamos a crear un script para copiar con python nuestra clave ssh al directorio root. Primero tendremos que crear el fichero authorized_keys:
 
 > cat /tmp/authorized_keys 
 > ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQCoj4xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx root@kali
 
-Ahora vamos a crear un pequeño script, se puede mejorar mucho:
+Ahora vamos a crear un pequeño script:
 
 * Comprobar si el directorio /root/.ssh existe
 * Copiara el fichero  /root/.ssh/authorized_keys al /tmp
