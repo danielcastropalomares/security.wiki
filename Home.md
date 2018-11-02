@@ -1,3 +1,5 @@
+# [[https://github.com/mzet-/linux-exploit-suggester/blob/master/README.md linux-exploit-sugester]]
+
 # snmpcheck
 
 Muestras la información obtenida por SNMP de forma amigable
