@@ -1,4 +1,4 @@
-# [[https://github.com/mzet-/linux-exploit-suggester/blob/master/README.md linux-exploit-sugester]]
+# [linux-exploit-sugester](https://github.com/mzet-/linux-exploit-suggester/blob/master/README.md)
 
 # snmpcheck
 
