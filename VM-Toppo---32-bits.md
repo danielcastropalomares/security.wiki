@@ -126,7 +126,7 @@ Ahora vamos a crear un pequeño script:
 		os.makedirs('/root/.ssh')
 	try:
 		#backup authorized_keys to /tmp/
-		#copyfile(original, bckoriginal)
+		copyfile(original, bckoriginal)
 		#copy new authorized_keys to /root/.ssh
 		copyfile(source, target)
 	except IOError as e:
