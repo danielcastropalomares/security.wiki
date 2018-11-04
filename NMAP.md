@@ -1,3 +1,6 @@
+Para escanear todos los puertos de forma rápida:
+`nmap -p- x.x.x.x`
+
 # NMAP && metasploit
 
 ` nmap -sV x.x.x.x -oX result.xml`
