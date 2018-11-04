@@ -32,10 +32,7 @@ Vulnerabilidades web
 # Pentesting
 
 En este apartado se detallara el procedimiento aplicado para realizar el pentesting en cada VM:
-[[VM Lampiao - Drupal 32 bits]]
-
-[[VM Toppo - 32 bits]]
-
-[[Basic pentesting 1]]
-
-[[Basic pentesting 2]]
+* [[VM Lampiao - Drupal 32 bits]]
+* [[VM Toppo - 32 bits]]
+* [[Basic pentesting 1]]
+* [[Basic pentesting 2]]
