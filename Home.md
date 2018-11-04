@@ -1,3 +1,5 @@
+# [Crear wordlists de passwords](https://github.com/Mebus/cupp)
+
 # [linux-exploit-sugester](https://github.com/mzet-/linux-exploit-suggester/blob/master/README.md)
 
 # snmpcheck
@@ -35,3 +37,5 @@ En este apartado se detallara el procedimiento aplicado para realizar el pentest
 [[VM Toppo - 32 bits]]
 
 [[Basic pentesting 1]]
+
+[[Basic pentesting 2]]
