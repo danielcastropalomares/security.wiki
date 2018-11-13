@@ -25,7 +25,11 @@ Mostrar toda la información posible de un dominio:
 
 Vulnerabilidades web
 
-` nikto -host x.x.x.x`
+` nikto  -C all -host x.x.x.x`
+
+# Wordpress scaner
+
+` wpscan –url http://IP/ –enumerate p`
 
 # [ tips and tricks ](https://jivoi.github.io/2015/07/01/pentest-tips-and-tricks/)
 
