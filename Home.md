@@ -1,6 +1,6 @@
 # [Crear wordlists de passwords](https://github.com/Mebus/cupp)
 
-# [linux-exploit-sugester](https://github.com/mzet-/linux-exploit-suggester/blob/master/README.md)
+# [kernelpop](https://github.com/spencerdodd/kernelpop)
 
 # snmpcheck
 
