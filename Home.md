@@ -46,23 +46,10 @@ Una vez obtenida la shell:
 
 	python -c 'import pty;pty.spawn("/bin/bash")'
 
+# [[ NMAP ]]
 
 # [ tips and tricks ](https://jivoi.github.io/2015/07/01/pentest-tips-and-tricks/)
 
-# [[ NMAP ]]
-
-# Pentesting
-
-En este apartado se detallara el procedimiento aplicado para realizar el pentesting en cada VM:
-## Level easy
-* [[VM Lampiao - Drupal 32 bits]]
-* [[VM Toppo - 32 bits]]
-* [[Basic pentesting 1]]
-* [[Basic pentesting 2]]
-* [[Blacklight]]
-# [ tips and tricks ](https://jivoi.github.io/2015/07/01/pentest-tips-and-tricks/)
-
-# [[ NMAP ]]
 
 # Pentesting
 
