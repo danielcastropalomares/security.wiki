@@ -17,6 +17,8 @@ En este apartado se detallara el procedimiento aplicado para realizar el pentest
 
 ## [kernelpop](https://github.com/spencerdodd/kernelpop)
 
+## [[ NMAP ]]
+
 ## snmpcheck
 
 Muestras la información obtenida por SNMP de forma amigable
@@ -61,7 +63,6 @@ Una vez obtenida la shell:
 
 	python -c 'import pty;pty.spawn("/bin/bash")'
 
-## [[ NMAP ]]
 
 
 
