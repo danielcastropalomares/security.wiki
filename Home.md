@@ -26,6 +26,28 @@ Muestras la información obtenida por SNMP de forma amigable
 
 `snmpcheck -t x.x.x.x`
 
+## msfconsole
+
+Primero tendremos que iniciar la BBD postgresql:
+
+`/etc/init.d/postgresql start`
+
+Ahora ya podemos entrar dentro de la consola:
+
+`msfconsole`
+
+Para buscar y utilizar un exploit:
+
+`search TEST`
+
+`exploit TEST`
+
+Si queremos saber que variables podemos utilizar en el exploit:
+
+`info`
+
+`SET RHOST x.x.x.x`
+
 ## theharvester
 
 Obtener información de un dominio desde diferentes motores de búsqueda:
