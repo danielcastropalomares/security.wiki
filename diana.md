@@ -73,12 +73,12 @@ Escanemos el directorio web:
 	+ 1 host(s) tested
 
 
-Si inspeccionamos el código dentro de la pagina nothing encontramos encontramos una serie de passwords:
+Si inspeccionamos el código dentro de la página nothing encontramos una serie de passwords:
 
 	http://172.31.255.124/nothing/
 	<!--#my secret pass freedom password helloworld! diana iloveroot -->
 
-Dentro de la pagina secure, encontramos un fichero .zip llamado backup:
+Dentro de la página secure, hallamos un fichero .zip llamado backup:
 
 	http://172.31.255.124/secure/
 	[ICO]	Name	Last modified	Size	Description
@@ -97,7 +97,7 @@ Dentro del fichero encontramos el siguiente contenido:
 	url : /SecreTSMSgatwayLogin
 
 
-Accedemos vía web a la URL que nos indica en el fichero anterior:
+Accedemos vía web a la URL que nos indica en el fichero anterior y como password utilizamos una de las credenciales del fichero backup-cred:
 
 	http://172.31.255.124/SecreTSMSgatwayLogin
 	touhid
