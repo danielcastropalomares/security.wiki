@@ -15,7 +15,7 @@ En este apartado se detallara el procedimiento aplicado para realizar el pentest
 
 ## Level easy - Intermediate
 
-* [[linesecurity1]]
+* [[lin.security1]]
 
 
 # Utilidades
