@@ -1,4 +1,4 @@
-# Pentesting
+# WALKTHROUGHS
 
 En este apartado se detallara el procedimiento aplicado para realizar el pentesting en cada VM:
 ## Level easy
