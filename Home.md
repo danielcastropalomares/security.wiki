@@ -28,6 +28,8 @@ En este apartado se detallara el procedimiento aplicado para realizar el pentest
 
 ## [kernelpop](https://github.com/spencerdodd/kernelpop)
 
+## [Automatic Scan/dir/vuln](https://securityonline.info/osmedeus/)
+
 ## [Multi Tool vulneraty](https://github.com/skavngr/rapidscan)
 
 ## [[ NMAP ]]
