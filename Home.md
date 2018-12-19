@@ -77,7 +77,6 @@ Mostrar toda la información posible de un dominio:
 
 ## Nikto
 
-
 Vulnerabilidades web
 
 ` nikto  -C all -host x.x.x.x`
@@ -85,6 +84,13 @@ Vulnerabilidades web
 ## Wordpress scaner
 
 ` wpscan –url http://IP/ –enumerate p`
+
+## Binarios SUID
+
+Buscar archivos con SUID configurado:
+
+`find / -perm -u=s -type f 2>/dev/null`
+
 ## Reverse shell
 
 Maquina atacante:
