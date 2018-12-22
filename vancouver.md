@@ -164,6 +164,7 @@ Escaneamos el wordpress con wpscan y vemos que es una versión muy antigua:
 Ahora accederemos con las credenciales que hemos encontrado anteriormente y editamos el siguiente fichero para subir una shell php, en mi caso he utilizado la siguiente:
 
 	https://github.com/flozz/p0wny-shell
+        Appareance  > Editor > 404.php
 
 Una vez hemos editado el archivo, accederemos a la URL en cuestión:
 
