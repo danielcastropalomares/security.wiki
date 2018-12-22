@@ -31,6 +31,7 @@ En este apartado se detallara el procedimiento aplicado para realizar el pentest
 * [RapidScan - remote - The Multi-Tool Web Vulnerability Scanner](https://github.com/skavngr/rapidscan)
 * [kernelpop - local](https://github.com/spencerdodd/kernelpop)
 * [Lynis - local - audit system UNIX](https://cisofy.com/lynis/)
+* [unixs-privs-check - local](http://pentestmonkey.net/tools/audit/unix-privesc-check)
 
 ## [[ NMAP ]]
 
