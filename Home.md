@@ -88,7 +88,8 @@ Vulnerabilidades web
 
 ## Wordpress scaner
 
-` wpscan –url http://IP/ –enumerate p`
+` wpscan --url http://IP/ --enumerate p`
+` wpscan --enumerate u --disable-tls-checks --url https://IP:12380/blogblog`
 
 ## Binarios SUID
 
