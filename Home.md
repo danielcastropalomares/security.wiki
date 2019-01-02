@@ -17,6 +17,7 @@ En este apartado se detallara el procedimiento aplicado para realizar el pentest
 * [[Droopy]]
 * [[vancouver]]
 * [[SecTalks: BNE0x03 - Simple]]
+* [[Fristileaks]]
 
 ## Level easy - Intermediate
 
