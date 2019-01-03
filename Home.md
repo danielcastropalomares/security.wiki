@@ -118,10 +118,10 @@ Una vez obtenida la shell:
 
 	python -c 'import pty;pty.spawn("/bin/bash")'
 
-# Pentester lab
+# Web for pentester
 
-Pruebas extraídas de la web:
-https://pentesterlab.com/exercises/web_for_pentester
+Pruebas extraídas de la web: https://pentesterlab.com/exercises/web_for_pentester
+
 ## XSS
 
       http://172.31.255.111/xss/example1.php?name=%3Cscript%3Ealert(%22HACKER%22)%3C/script%3E
