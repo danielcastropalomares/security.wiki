@@ -68,6 +68,8 @@ Si queremos saber que variables podemos utilizar en el exploit:
 
 `SET RHOST x.x.x.x`
 
+[[reverse msfconsole]]
+
 ## theharvester
 
 Obtener información de un dominio desde diferentes motores de búsqueda:
