@@ -1,7 +1,6 @@
 # WALKTHROUGHS
 
 En este apartado se detallara el procedimiento aplicado para realizar el pentesting en cada VM:
-## Level easy
 * [[VM Lampiao - Drupal 32 bits]]
 * [[VM Toppo - 32 bits]]
 * [[Basic pentesting 1]]
