@@ -119,6 +119,10 @@ Maquina victima
 Una vez obtenida la shell:
 
 	python -c 'import pty;pty.spawn("/bin/bash")'
+        <Ctrl+z> bg
+        stty raw -echo
+        fg
+        reset
 
 # Web for pentester
 
