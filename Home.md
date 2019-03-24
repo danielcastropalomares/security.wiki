@@ -31,7 +31,6 @@ En este apartado se detallara el procedimiento aplicado para realizar el pentest
 
 * [ tips and tricks ](https://jivoi.github.io/2015/07/01/pentest-tips-and-tricks/)
 * [Crear wordlists de passwords](https://github.com/Mebus/cupp)
-* [OSmedeus - remote - Scan/dir/vuln](https://securityonline.info/osmedeus/)
 * [RapidScan - remote - The Multi-Tool Web Vulnerability Scanner](https://github.com/skavngr/rapidscan)
 * [kernelpop - local](https://github.com/spencerdodd/kernelpop)
 * [Lynis - local - audit system UNIX](https://cisofy.com/lynis/)
@@ -84,11 +83,13 @@ Mostrar toda la información posible de un dominio:
 
 `dnsenum --enum test.com`
 
-## Nikto
+## Bruteforce Web directorios
 
 Vulnerabilidades web
 
 ` nikto  -C all -host x.x.x.x`
+
+* [OSmedeus - remote - Scan/dir/vuln](https://securityonline.info/osmedeus/)
 
 ## Wordpress scanner
 
