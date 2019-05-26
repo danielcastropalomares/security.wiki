@@ -184,8 +184,8 @@ Y ejecutamos el binario sky nuevamente:
 	# 
 
 Si verificamos con que usuario se esta ejecutando, nos aparece el usuario silky, pero estamos dentro del grupo root:
-	# id
-	uid=1000(silky) gid=1000(silky) euid=0(root) groups=1000(silky),24(cdrom),25(floppy),29(audio),30(dip),44(video),46(plugdev),108(netdev),113(bluetooth),114(lpadmin),119(scanner)
+
+	![](https://i.ibb.co/TrrWvg2/01.png)
 
 Accedemos al directorio root para leer la bandera:
 
