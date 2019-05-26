@@ -110,29 +110,7 @@ Y ya lo tenemos:
 
 Ahora si accedemos por ssh y buscamos binarios SUID:
 
-
-	silky@Silky-CTF:~$ find / -perm -u=s -type f 2>/dev/null
-	/bin/su
-	/bin/ping
-	/bin/mount
-	/bin/umount
-	/bin/ntfs-3g
-	/bin/fusermount
-	/usr/bin/newgrp
-	/usr/bin/sky
-	/usr/bin/chfn
-	/usr/bin/passwd
-	/usr/bin/pkexec
-	/usr/bin/gpasswd
-	/usr/bin/chsh
-	/usr/lib/dbus-1.0/dbus-daemon-launch-helper
-	/usr/lib/policykit-1/polkit-agent-helper-1
-	/usr/lib/openssh/ssh-keysign
-	/usr/lib/spice-gtk/spice-client-glib-usb-acl-helper
-	/usr/lib/eject/dmcrypt-get-device
-	/usr/lib/xorg/Xorg.wrap
-	/usr/sbin/pppd
-	silky@Silky-CTF:~$ 
+![](https://i.ibb.co/ydxYYJF/00.png)
 
 Encontramos sky:
 
@@ -143,24 +121,7 @@ Encontramos sky:
 
 Si miramos dentro del binario, vemos que utiliza el binario whoami sin el path absoluto:
 
-	silky@Silky-CTF:~$ strings /usr/bin/sky | more
-	/lib64/ld-linux-x86-64.so.2
-	04I0KBY
-	libc.so.6
-	system
-	__cxa_finalize
-	__libc_start_main
-	_ITM_deregisterTMCloneTable
-	__gmon_start__
-	_Jv_RegisterClasses
-	_ITM_registerTMCloneTable
-	GLIBC_2.2.5
-	AWAVA
-	AUATL
-	[]A\A]A^A_
-	echo 'Seide ist ein tierischer Faserstoff. Sie wird aus den Kokons der Seidenraupe, der Larve des Seidenspinners, gewonnen. 
-	gezeichnet:';   whoami
-	;*3$"
+![](https://i.ibb.co/ZVrYVgD/00b.png)
 
 Primeramente copiamos verificamos el path actual:
 
@@ -185,7 +146,7 @@ Y ejecutamos el binario sky nuevamente:
 
 Si verificamos con que usuario se esta ejecutando, nos aparece el usuario silky, pero estamos dentro del grupo root:
 
-	![](https://i.ibb.co/TrrWvg2/01.png)
+![](https://i.ibb.co/TrrWvg2/01.png)
 
 Accedemos al directorio root para leer la bandera:
 
